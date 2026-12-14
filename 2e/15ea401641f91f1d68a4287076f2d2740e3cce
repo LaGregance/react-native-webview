@@ -1,0 +1,27 @@
+PUBLISH_FORK.md
+  s_1017447ad48811::t_ef480f127a4e25 1-91
+README.md
+  s_1017447ad48811::t_c87705fede6d4a 3-17
+package.json
+  s_1017447ad48811::t_29e59433746bf2 2-3,5-8,12-13,17,37-39,57
+react-native-webview.podspec
+  s_1017447ad48811::t_3bfdfdaeeac304 9,18
+scripts/publish.sh
+  s_1017447ad48811::t_e89222c7e630da 1-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2e15ea401641f91f1d68a4287076f2d2740e3cce",
+  "prompts": {},
+  "sessions": {
+    "s_1017447ad48811": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4d947390-163c-4fc2-9448-89adf824fd06",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "LaGregance <gregoire.taja@gmail.com>"
+    }
+  }
+}
