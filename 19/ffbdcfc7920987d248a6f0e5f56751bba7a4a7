@@ -1,0 +1,21 @@
+bun.lock
+  s_1017447ad48811::t_6fec85926ad8c3 30
+package.json
+  s_1017447ad48811::t_476893c7203536 84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "19ffbdcfc7920987d248a6f0e5f56751bba7a4a7",
+  "prompts": {},
+  "sessions": {
+    "s_1017447ad48811": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4d947390-163c-4fc2-9448-89adf824fd06",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "LaGregance <gregoire.taja@gmail.com>"
+    }
+  }
+}
