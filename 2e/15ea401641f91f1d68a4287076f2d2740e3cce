@@ -1,13 +1,19 @@
 PUBLISH_FORK.md
   s_1017447ad48811::t_ef480f127a4e25 1-91
+  s_a4415a0d913af5::t_87e36a0611a0c2 51,55-58
+  s_a4415a0d913af5::t_49f5b76c198712 73-75,77-83,86
+  s_a4415a0d913af5::t_ef2844587b45db 59
 README.md
   s_1017447ad48811::t_c87705fede6d4a 3-17
+  s_a4415a0d913af5::t_ccb789de08b1a8 3-7,9,17
+  s_a4415a0d913af5::t_1fb31a71012f1a 10-12,14-16
 package.json
   s_1017447ad48811::t_29e59433746bf2 2-3,5-8,12-13,17,37-39,57
 react-native-webview.podspec
   s_1017447ad48811::t_3bfdfdaeeac304 9,18
 scripts/publish.sh
   s_1017447ad48811::t_e89222c7e630da 1-32
+  s_a4415a0d913af5::t_00514d792d2854 27
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -20,6 +26,14 @@ scripts/publish.sh
         "tool": "claude",
         "id": "4d947390-163c-4fc2-9448-89adf824fd06",
         "model": "claude-fable-5-2"
+      },
+      "human_author": "LaGregance <gregoire.taja@gmail.com>"
+    },
+    "s_a4415a0d913af5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "aaf1286b-c44f-4b4e-b10b-6a5029fb6abf",
+        "model": "claude-opus-5-5"
       },
       "human_author": "LaGregance <gregoire.taja@gmail.com>"
     }
