@@ -1,0 +1,19 @@
+android/src/main/java/com/reactnativecommunity/webview/RNCWebViewWrapper.kt
+  s_1017447ad48811::t_1fc372447cf5b3 7,12,31-36,44-56,58-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b105cc9a7caf75b821c18c1d4902a2d49f299366",
+  "prompts": {},
+  "sessions": {
+    "s_1017447ad48811": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4d947390-163c-4fc2-9448-89adf824fd06",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "LaGregance <gregoire.taja@gmail.com>"
+    }
+  }
+}
