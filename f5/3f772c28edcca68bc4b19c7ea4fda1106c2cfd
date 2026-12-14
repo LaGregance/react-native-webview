@@ -1,0 +1,17 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f53f772c28edcca68bc4b19c7ea4fda1106c2cfd",
+  "prompts": {},
+  "sessions": {
+    "s_a4415a0d913af5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "aaf1286b-c44f-4b4e-b10b-6a5029fb6abf",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "LaGregance <gregoire.taja@gmail.com>"
+    }
+  }
+}
