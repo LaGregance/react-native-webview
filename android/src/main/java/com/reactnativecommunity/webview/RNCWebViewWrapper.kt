@@ -4,10 +4,12 @@ import android.content.Context
 import android.graphics.Color
 import android.view.MotionEvent
 import android.view.View
+import android.view.ViewConfiguration
 import android.view.ViewGroup
 import android.webkit.WebView
 import android.widget.FrameLayout
 import androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+import kotlin.math.abs
 
 /**
  * A [FrameLayout] container to hold the [RNCWebView].
@@ -26,6 +28,12 @@ class RNCWebViewWrapper(context: Context, val webView: RNCWebView) : FrameLayout
     swipeRefreshLayout = object : SwipeRefreshLayout(context) {
       private var canInnerChildScrollUp = false
       private var scrollCheckComplete = false
+      private val touchSlop = ViewConfiguration.get(context).scaledTouchSlop
+      private var startX = 0f
+      private var startY = 0f
+      // Set once the gesture is identified as horizontal: it then belongs to the
+      // web content (carousel, slider...) until the finger is lifted.
+      private var horizontalLocked = false
 
       override fun canChildScrollUp(): Boolean {
         if (!scrollCheckComplete) return webView.canScrollVertically(-1)
@@ -33,7 +41,23 @@ class RNCWebViewWrapper(context: Context, val webView: RNCWebView) : FrameLayout
       }
 
       override fun onInterceptTouchEvent(ev: MotionEvent): Boolean {
+        if (ev.actionMasked == MotionEvent.ACTION_MOVE) {
+          if (horizontalLocked) return false
+          val dx = abs(ev.x - startX)
+          val dy = abs(ev.y - startY)
+          // SwipeRefreshLayout only looks at the vertical distance, so a horizontal
+          // swipe drifting slightly downward would be intercepted and cancelled.
+          if (dx > touchSlop && dx > dy) {
+            horizontalLocked = true
+            return false
+          }
+          // Do not let a mostly horizontal diagonal start the refresh either.
+          if (dx > dy) return false
+        }
         if (ev.action == MotionEvent.ACTION_DOWN) {
+          startX = ev.x
+          startY = ev.y
+          horizontalLocked = false
           scrollCheckComplete = false
           val density = resources.displayMetrics.density
           val x = (ev.x / density).toInt()
